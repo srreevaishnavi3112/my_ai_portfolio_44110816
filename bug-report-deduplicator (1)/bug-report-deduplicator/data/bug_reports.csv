@@ -1,0 +1,104 @@
+bug_id,module,reported_on,title,steps,reporter_severity
+BUG-0001,Orders,2026-09-01,Order history pagination skips page 3,1. Open Order history with 40 orders 2. Go from page 2 to page 4 3. Page 3 is skipped,Medium
+BUG-0002,Profile,2026-09-03,Phone number accepts letters,1. Open Profile 2. Type letters in the phone number field 3. Field accepts them,Low
+BUG-0003,Orders,2026-09-04,Page 3 missing in order history pagination,1. Open Order history with 40 orders 2. Go from page 2 to page 4 3. Page 3 is skipped Happens every time.,Low
+BUG-0004,Orders,2026-09-05,Cannot download invoice,1. Open a delivered order 2. Click Download invoice 3. Server returns 404,Medium
+BUG-0005,Login,2026-09-06,Page crashes on submit,1. Fill the login form 2. Click Submit 3. The page crashes with a white screen,High
+BUG-0006,Payments,2026-09-07,Currency symbol missing on payment page,1. Open the payment page 2. Amounts are shown without the rupee symbol,Low
+BUG-0007,Settings,2026-09-08,Cannot change account password,1. Open Change password 2. Submit old and new password 3. Server error 500,High
+BUG-0008,Notifications,2026-09-09,Email notification not sent for order confirmation,1. Place an order 2. Wait for the confirmation email 3. No email is ever received,High
+BUG-0009,Cart,2026-09-10,Cannot remove item from cart,1. Add an item 2. Open cart 3. Click the Remove button 4. Nothing happens,Medium
+BUG-0010,Payments,2026-09-12,Refund status shows wrong amount,1. Request a refund of Rs. 500 2. Open refund status 3. It shows Rs. 50,High
+BUG-0011,Login,2026-09-12,Account locked after one failed attempt,1. Enter a wrong password once 2. Try again with the right password 3. Account shows as locked,High
+BUG-0012,Settings,2026-09-12,Change password form returns server error,1. Open Change password 2. Submit old and new password 3. Server error 500 Seen on Chrome 120.,High
+BUG-0013,Cart,2026-09-13,Cart items disappear after logout,1. Add items to cart 2. Log out 3. Log in again 4. Cart is empty,High
+BUG-0014,Notifications,2026-09-15,Push notification delayed by 10 minutes,1. Trigger an order update 2. Wait for the push notification 3. It arrives about 10 minutes late,High
+BUG-0015,Search,2026-09-15,Search returns no results for valid keyword,1. Type 'laptop' in the search bar 2. Press Enter 3. 'No results found' is shown although laptops exist,Medium
+BUG-0016,Login,2026-09-15,Unable to login with valid credentials,1. Open login page 2. Enter valid email and password 3. Click Login 4. Error 'Invalid credentials' is shown,High
+BUG-0017,Orders,2026-09-17,Page shows blank screen after loading,1. Open My Orders 2. The page remains blank after loading,High
+BUG-0018,Login,2026-09-18,Cannot log in using valid credentials,1. Open login page 2. Enter valid email and password 3. Click Login 4. Error 'Invalid credentials' is shown Also on Firefox.,Medium
+BUG-0019,Search,2026-09-21,Filter by price range ignores upper limit,1. Set price filter 100 to 500 2. Results include items priced 900,Medium
+BUG-0020,Cart,2026-09-21,Typo in remove item confirmation message,1. Click the remove icon on a cart item 2. Read the confirmation popup text 3. 'Are you shure' is spelled wrongly,Low
+BUG-0021,Cart,2026-09-21,Button not responding,1. Open cart with 5 items 2. Click the Save for later button 3. Nothing happens,Medium
+BUG-0022,Orders,2026-09-22,Invoice download link returns 404,1. Open a delivered order 2. Click Download invoice 3. Server returns 404,Medium
+BUG-0023,Notifications,2026-09-23,Push notifications arrive very late,1. Trigger an order update 2. Wait for the push notification 3. It arrives about 10 minutes late Seen on Chrome 120.,High
+BUG-0024,Orders,2026-09-23,Invoice PDF link gives Not Found error,1. Open a delivered order 2. Click Download invoice 3. Server returns 404 Happens every time.,High
+BUG-0025,Login,2026-09-23,Login fails even with correct username and password,1. Open login page 2. Enter valid email and password 3. Click Login 4. Error 'Invalid credentials' is shown Happens every time.,Critical
+BUG-0026,Login,2026-09-24,Account gets locked after a single wrong password,1. Enter a wrong password once 2. Try again with the right password 3. Account shows as locked Seen on Chrome 120.,High
+BUG-0027,Settings,2026-09-24,Button not responding,1. Open Settings 2. Click the Export data button 3. Nothing happens,Medium
+BUG-0028,Cart,2026-09-25,Cart is emptied after user logs out and logs in again,1. Add items to cart 2. Log out 3. Log in again 4. Cart is empty Reproduced on the Android app.,High
+BUG-0029,Cart,2026-09-28,Remove button in cart does nothing,1. Add an item 2. Open cart 3. Click the Remove button 4. Nothing happens Happens every time.,Medium
+BUG-0030,Search,2026-09-30,No results shown when searching a valid keyword,1. Type 'laptop' in the search bar 2. Press Enter 3. 'No results found' is shown although laptops exist Also on Firefox.,High
+BUG-0031,Cart,2026-09-30,Spelling mistake in remove from cart confirmation popup,1. Click the remove icon on a cart item 2. Read the confirmation popup text 3. 'Are you shure' is spelled wrongly Happens every time.,Low
+BUG-0032,Notifications,2026-10-01,Delay of around 10 minutes in receiving push notifications,1. Trigger an order update 2. Wait for the push notification 3. It arrives about 10 minutes late,Medium
+BUG-0033,Settings,2026-10-02,Email change confirmation link expired,1. Change the account email 2. Click the confirmation link 3. Link says it has expired,Medium
+BUG-0034,Settings,2026-10-02,Dark mode not saved after refresh,1. Switch on dark mode 2. Refresh the page 3. Light mode is back,Medium
+BUG-0035,Cart,2026-10-02,Coupon code not applied,1. Add an item 2. Enter coupon SAVE10 in cart 3. Click Apply 4. Discount is not applied,Medium
+BUG-0036,Login,2026-10-04,Remember me checkbox does not persist session,1. Tick Remember me 2. Log in 3. Close and reopen the browser 4. User is asked to log in again,Medium
+BUG-0037,Payments,2026-10-04,UPI payment stuck on processing screen,1. Choose UPI at checkout 2. Approve in the UPI app 3. Page keeps spinning on 'Processing',High
+BUG-0038,Payments,2026-10-05,Payment fails with valid credit card,1. Go to checkout 2. Enter valid card details 3. Click Pay 4. Payment declined error,High
+BUG-0039,Search,2026-10-05,Search is very slow with more than 3 filters,1. Apply 4 filters 2. Click Search 3. Results appear after more than 20 seconds,High
+BUG-0040,Search,2026-10-05,Search results are empty for an existing product name,1. Type 'laptop' in the search bar 2. Press Enter 3. 'No results found' is shown although laptops exist Reproduced on the Android app.,Low
+BUG-0041,Settings,2026-10-06,Delete account has no confirmation,1. Click Delete account 2. Account is deleted instantly without any prompt,High
+BUG-0042,Search,2026-10-08,Page shows blank screen after loading,1. Open the search page 2. Submit a search 3. The page stays blank after loading,Medium
+BUG-0043,Settings,2026-10-09,Dark mode setting resets on page reload,1. Switch on dark mode 2. Refresh the page 3. Light mode is back Reproduced on the Android app.,Medium
+BUG-0044,Search,2026-10-09,Search takes over 20 seconds when multiple filters applied,1. Apply 4 filters 2. Click Search 3. Results appear after more than 20 seconds Seen on Chrome 120.,High
+BUG-0045,Payments,2026-10-10,Card payment fails even though card details are valid,1. Go to checkout 2. Enter valid card details 3. Click Pay 4. Payment declined error Reproduced on the Android app.,High
+BUG-0046,Orders,2026-10-14,Wrong delivery address shown in order details,1. Open an order 2. Check the delivery address 3. It shows the address of an older order,Medium
+BUG-0047,Login,2026-10-14,Login button misaligned on small screens,1. Open login page on a 360px wide phone 2. Observe the Login button,Low
+BUG-0048,Settings,2026-10-16,Confirmation link for email change shows expired message,1. Change the account email 2. Click the confirmation link 3. Link says it has expired Happens every time.,High
+BUG-0049,Settings,2026-10-16,Theme preference not persisted after refresh,1. Switch on dark mode 2. Refresh the page 3. Light mode is back Seen on Chrome 120.,High
+BUG-0050,Orders,2026-10-18,Order status stuck on Processing,1. Place an order 2. Wait 3 days 3. Status is still 'Processing',High
+BUG-0051,Payments,2026-10-18,UPI payment hangs on processing page,1. Choose UPI at checkout 2. Approve in the UPI app 3. Page keeps spinning on 'Processing' Also on Firefox.,Critical
+BUG-0052,Login,2026-10-18,Login button is misaligned on mobile screens,1. Open login page on a 360px wide phone 2. Observe the Login button Seen on Chrome 120.,Low
+BUG-0053,Payments,2026-10-19,Double charge on successful payment,1. Place an order 2. Pay by card 3. Payment succeeds 4. Bank statement shows two debits,Critical
+BUG-0054,Payments,2026-10-21,Customer charged twice for single order,1. Place an order 2. Pay by card 3. Payment succeeds 4. Bank statement shows two debits Seen on Chrome 120.,High
+BUG-0055,Orders,2026-10-21,Order remains in Processing state forever,,Medium
+BUG-0056,Payments,2026-10-21,Valid credit card payment gets declined,1. Go to checkout 2. Enter valid card details 3. Click Pay 4. Payment declined error Happens every time.,Critical
+BUG-0057,Notifications,2026-10-22,Notification sound plays twice,1. Receive a notification 2. The sound plays twice,Low
+BUG-0058,Orders,2026-10-22,Order details display incorrect delivery address,1. Open an order 2. Check the delivery address 3. It shows the address of an older order Also on Firefox.,Low
+BUG-0059,Settings,2026-10-23,Language dropdown shows duplicate entries,1. Open the language dropdown 2. English and Hindi are listed twice,Low
+BUG-0060,Search,2026-10-26,Search is case sensitive,1. Search for 'Phone' 2. Search for 'phone' 3. Results differ,Low
+BUG-0061,Settings,2026-10-27,Duplicate languages listed in language dropdown,1. Open the language dropdown 2. English and Hindi are listed twice,Low
+BUG-0062,Cart,2026-10-29,Cannot add item to cart,1. Open any product 2. Click Add to Cart 3. Cart counter stays at 0,High
+BUG-0063,Profile,2026-10-29,Profile photo upload fails for PNG files,1. Open Profile 2. Upload a .png photo 3. Error 'Upload failed' appears,Medium
+BUG-0064,Cart,2026-10-30,Cart page loads slowly,1. Add 50 items to cart 2. Open cart page 3. Page takes about 8 seconds to load,Low
+BUG-0065,Settings,2026-10-30,Timezone not saved,1. Change timezone 2. Save 3. Reopen Settings and the timezone is reset,Low
+BUG-0066,Orders,2026-10-31,Delivery date shows in wrong format,,Low
+BUG-0067,Payments,2026-11-01,Payment amount deducted twice for one transaction,1. Place an order 2. Pay by card 3. Payment succeeds 4. Bank statement shows two debits Seen on Chrome 120.,High
+BUG-0068,Cart,2026-11-01,Add to cart button does not add the item,1. Open any product 2. Click Add to Cart 3. Cart counter stays at 0 Reproduced on the Android app.,High
+BUG-0069,Orders,2026-11-02,Order status never changes from Processing,1. Place an order 2. Wait 3 days 3. Status is still 'Processing' Also on Firefox.,High
+BUG-0070,Profile,2026-11-02,Page crashes on submit,1. Edit the profile 2. Click Submit 3. The page crashes,High
+BUG-0071,Payments,2026-11-03,Page crashes on submit,1. Enter payment details 2. Click Submit 3. The page crashes,Critical
+BUG-0072,Profile,2026-11-04,Profile photo upload fails for JPG files,1. Open Profile 2. Upload a .jpg photo 3. Error 'Upload failed' appears,Medium
+BUG-0073,Profile,2026-11-04,Cannot upload PNG as profile picture,1. Open Profile 2. Upload a .png photo 3. Error 'Upload failed' appears Also on Firefox.,High
+BUG-0074,Payments,2026-11-05,Coupon code not applied,1. Add an item 2. Enter coupon SAVE10 on payment page 3. Click Apply 4. Discount is not applied,Medium
+BUG-0075,Search,2026-11-07,Search suggestions dropdown overlaps footer,1. Type 2 letters in the search bar 2. The suggestions dropdown overlaps the page footer,Low
+BUG-0076,Profile,2026-11-07,Changes to profile not saved,1. Edit the profile address 2. Click Save 3. Reload and the old address is back,High
+BUG-0077,Notifications,2026-11-07,Notification badge count wrong,1. Receive 3 notifications 2. Read them all 3. Badge still shows 3,Low
+BUG-0078,Profile,2026-11-08,PNG profile image upload shows error,1. Open Profile 2. Upload a .png photo 3. Error 'Upload failed' appears,Medium
+BUG-0079,Notifications,2026-11-08,Email notification goes to spam folder,1. Trigger a notification email 2. Check the inbox 3. Email is in the spam folder,Medium
+BUG-0080,Notifications,2026-11-09,Cannot mark all notifications as read,1. Open notification centre 2. Click Mark all as read 3. Nothing changes,Medium
+BUG-0081,Login,2026-11-09,Session expires immediately after login,1. Log in successfully 2. Wait a few seconds 3. App redirects back to login page,High
+BUG-0082,Cart,2026-11-10,Item is not added to cart when clicking Add to Cart,1. Open any product 2. Click Add to Cart 3. Cart counter stays at 0 Also on Firefox.,High
+BUG-0083,Orders,2026-11-13,Invoice number duplicated across orders,1. Place two orders in the same second 2. Both invoices carry the same invoice number,High
+BUG-0084,Orders,2026-11-13,Cancel order button visible after shipping,"1. Order an item 2. After it ships, open the order 3. Cancel button is still visible",Medium
+BUG-0085,Cart,2026-11-13,Cart total not updated after changing quantity,1. Add an item 2. Change quantity from 1 to 3 in cart 3. Total still shows the price of 1,Medium
+BUG-0086,Payments,2026-11-14,Payment receipt PDF not downloadable,1. Complete a payment 2. Click Download receipt 3. File is empty or download fails,Medium
+BUG-0087,Notifications,2026-11-14,Unread notification badge shows incorrect count,1. Receive 3 notifications 2. Read them all 3. Badge still shows 3 Reproduced on the Android app.,Low
+BUG-0088,Login,2026-11-15,Password reset email not received,"1. Click Forgot password 2. Enter registered email 3. Submit 4. Wait 15 minutes, no email arrives",Medium
+BUG-0089,Notifications,2026-11-17,System emails are delivered to spam,1. Trigger a notification email 2. Check the inbox 3. Email is in the spam folder Happens every time.,Medium
+BUG-0090,Login,2026-11-17,SQL error shown when email contains apostrophe,"1. Enter an email containing an apostrophe, e.g. o'neil@test.com 2. Click Login 3. Raw SQL error appears",Critical
+BUG-0091,Profile,2026-11-17,Profile name truncated in header,1. Set a long user name 2. Look at the header 3. The name is cut off,Low
+BUG-0092,Login,2026-11-18,Reset password email never arrives,"1. Click Forgot password 2. Enter registered email 3. Submit 4. Wait 15 minutes, no email arrives",Medium
+BUG-0093,Profile,2026-11-18,Profile edits are lost after clicking Save,1. Edit the profile address 2. Click Save 3. Reload and the old address is back Also on Firefox.,High
+BUG-0094,Payments,2026-11-19,Cannot download payment receipt as PDF,1. Complete a payment 2. Click Download receipt 3. File is empty or download fails Happens every time.,Medium
+BUG-0095,Notifications,2026-11-19,Mark all as read button has no effect,1. Open notification centre 2. Click Mark all as read 3. Nothing changes Happens every time.,Medium
+BUG-0096,Cart,2026-11-21,Quantity change does not refresh cart total,1. Add an item 2. Change quantity from 1 to 3 in cart 3. Total still shows the price of 1,Medium
+BUG-0097,Cart,2026-11-21,Cart total does not update when quantity is changed,1. Add an item 2. Change quantity from 1 to 3 in cart 3. Total still shows the price of 1,Low
+BUG-0098,Login,2026-11-22,Password reset mail not received after request,"1. Click Forgot password 2. Enter registered email 3. Submit 4. Wait 15 minutes, no email arrives Also on Firefox.",Low
+BUG-0099,Login,2026-11-23,Session ends a few seconds after successful login,1. Log in successfully 2. Wait a few seconds 3. App redirects back to login page Happens every time.,Medium
+BUG-0100,Notifications,2026-11-24,Notification emails land in spam,1. Trigger a notification email 2. Check the inbox 3. Email is in the spam folder Happens every time.,Medium
+BUG-0101,Search,2026-11-25,Autocomplete dropdown overlaps the footer,1. Type 2 letters in the search bar 2. The suggestions dropdown overlaps the page footer,Low
+BUG-0102,Login,2026-11-28,User is logged out right after signing in,1. Log in successfully 2. Wait a few seconds 3. App redirects back to login page Reproduced on the Android app.,High
+BUG-0103,Profile,2026-12-05,Long user name gets cut off in header,1. Set a long user name 2. Look at the header 3. The name is cut off Happens every time.,Medium
